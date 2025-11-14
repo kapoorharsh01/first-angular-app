@@ -1,12 +1,706 @@
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-<!-- * * * * * * * * * * * The content below * * * * * * * * * * * -->
-<!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * -->
-<!-- * * * * * * * * * * and can be replaced.  * * * * * * * * * * -->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-<!-- * * * * * * * * * Delete the template below * * * * * * * * * -->
-<!-- * * * * * * * to get started with your project! * * * * * * * -->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- <h1>Welcome to the Disney Land</h1>
+<h2>{{name}}</h2>
+<h3>{{5+10}}</h3>
+<h4>{{x==y}}</h4>
+<h2>{{'kapoor'.toUpperCase()}}</h2>
+<h2>{{name.toUpperCase()}}</h2>
 
+<app-login></app-login>
+
+<h1>Heading 2</h1>
+<app-login></app-login>
+<app-login></app-login>
+
+<app-signup></app-signup>
+
+<app-profile></app-profile>
+
+<button (click) = "handleClickEvent()">Click me</button>
+
+<button (click) = "sum(10, 10)">Sum</button> -->
+
+
+<!-- <h1>Counter Application</h1>
+<div style="text-align: center;">
+  <h2 class="count">{{count}}</h2>
+  <div>
+    <button (click) = "handleCounter('minus')" class="btn bg-red">Decrement</button>
+    <button (click) = "handleCounter('reset')" class="btn bg-black">Reset</button>
+    <button (click) = "handleCounter('plus')" class="btn bg-green">Increment</button>
+  </div>
+</div> -->
+
+<!-- Events -->
+<!-- <h1>Events in Angular</h1>
+ <button class="btn" name="login" (click) = "handleEvent($event)">Click Event</button>
+
+
+ <br>
+ <br>
+ <div (mouseenter) = "handleEvent($event)" style="background-color: blue; width: 100px; height: 100px;">
+
+ </div>
+
+ <div (mouseleave) = "handleEvent($event)" style="background-color: yellow; width: 100px; height: 100px;">
+
+ </div>
+
+ <br>
+ <br>
+ <input 
+  (input) = "handleEvent($event)"
+  (focus) = "handleEvent($event)"
+  (blur) = "handleEvent($event)"
+ type="text" name="user"> -->
+
+
+<!-- Get & Set Input field value -->
+<!-- <h1>Get & Set Input field value</h1>
+<h1>User name is : {{displayName}}</h1>
+<input type="text" value="{{name}}" (input) = "getName($event)" placeholder="Enter your Name">
+<br> <br>
+<button (click) = "showName($event)">Get Value</button>
+<button (click) = "setName()">Set Value</button>
+<hr>
+
+<h1>User email is : {{email}}</h1>
+<input type="text" value = "{{email}}" placeholder="Enter email" #emailField>
+<button (click) = "getEmail(emailField.value)">Get email</button>
+<button (click) = "setEmail()">Set email</button> -->
+
+
+<!-- Style Options -->
+<!-- <style>
+  h2{
+    background-color: blue;
+  }
+</style>
+
+<h1>Style Options & Rules</h1>
+
+<h2 style="color: yellow;">My heading</h2>
+
+<app-posts></app-posts> -->
+
+
+<!-- If Else | Control Flow -->
+
+<!-- @if(x > 5){
+  <div style="width: 200px; height: 200px; background-color: green;">
+ 
+  </div>
+} -->
+
+<!-- <button (click) = "hide()">Hide Div</button>
+<button (click) = "show()">Show Div</button>
+<button (click) = "toggle()">Toggle Div</button>
+
+
+@if(display){
+  <div style="width: 200px; height: 200px; background-color: green;">
+  </div>
+}
+
+<hr> 
+
+<button (click) = "toggleTwo()">{{toggleDiv ? 'Show Red Div' : 'Show Gold Div'}}</button>
+@if(toggleDiv){
+  <div style="background-color: gold; width: 200px; height: 200px;"></div>
+}
+@else{
+  <div style="background-color: red; width: 200px; height: 200px;"></div>
+} -->
+
+<!-- ElseIf Condition -->
+
+<!-- <button (click) = "handleColor(1)">Red</button>
+<button (click) = "handleColor(2)">Blue</button>
+<button (click) = "handleColor(3)">Green</button>
+<button (click) = "handleColor(10)">Other</button>
+<input type="text" (input) = "handleInput($event)">
+
+@if(color == 1){
+  <div style="background-color: red; width: 100px; height: 100px;"></div>
+}
+@else if(color == 2){
+  <div style="background-color: blue; width: 100px; height: 100px;"></div>
+}
+@else if(color == 3){
+  <div style="background-color: green; width: 100px; height: 100px;"></div>
+}
+@else{
+  <div style="background-color: black; width: 100px; height: 100px;"></div>
+} -->
+
+<!-- Switch Case  -->
+
+<!-- <button (click) = "handleColor('red')">Red</button>
+<button (click) = "handleColor('blue')">Blue</button>
+<button (click) = "handleColor('green')">Green</button>
+<button (click) = "handleColor('gold')">Gold</button>
+<input type="text" placeholder="Enter Color" (input) = "changeColor($event)"> -->
+<!-- $ isn't jquery symbol instead it's special variable of angular -->
+
+<!-- @switch(color){
+  @case('red'){
+    <h1 style="background-color: red;">Red Color</h1>
+  }
+
+  @case('green'){
+    <h1 style="background-color: green;">Green Color</h1>
+  }
+
+  @case('blue'){
+    <h1 style="background-color: blue;">Blue Color</h1>
+  }
+
+  @default{
+    <h1 style="background-color: black; color: white;">No Color Match</h1>
+  }
+} -->
+
+<!-- Loops -->
+<!-- <h1>Loops in Angular</h1> -->
+<!-- <h2>{{users[0]}}</h2> -->
+
+<!-- @for(user of users; track user){
+  <h2>{{user}}</h2>
+}
+
+<hr>
+
+@for(student of students; track student; let id = $index){
+  <h3>
+    <span>{{id+1}}</span>
+    <span>{{student.name}}</span>
+    <span>{{student.age}}</span>
+    <span>{{student.email}}</span>
+    <button (click) = "getName(student.name)">Get Name</button>
+  </h3>
+} -->
+
+<!-- Signals -->
+
+<!-- <h2>{{count()}}</h2> -->
+<!-- <h2>{{x}}</h2> -->
+<!-- <button (click) = "count.set(200)">Increase Signal</button> -->
+<!-- <button (click) = "updateValue()">Update Value</button> -->
+
+<!-- <button (click) = "updateValue('dec')">Decrement</button>
+<h1>{{count()}}</h1>
+<button (click) = "updateValue('inc')">Increment</button> -->
+
+<!-- <button (click) = "count.set(count()-1)">Decrement</button>
+<h1>{{count()}}</h1>
+<button (click) = "count.set(count()+1)">Increment</button> -->
+
+<!-- Datatype with Signals -->
+<!-- <h1>{{data()}}</h1> -->
+<!-- <h1>{{count()}}</h1> -->
+<!-- <button (click) = "updateSignal()">Update Signal</button> -->
+
+
+<!-- Computed Signal -->
+<!-- <h1>{{z()}}</h1>
+<button (click) = "showValue()">Show Value</button>
+<button (click) = "updateX()">Update X</button> -->
+
+
+<!-- Effect in angular -->
+<!-- <h1>{{count()}}</h1>
+ <button (click) = "toggleValue()">Update Username</button>
+
+@if(displayHeading){
+
+  <h1 style="background-color: red;">Page Heading</h1>
+
+} -->
+
+
+<!-- for loop contextual variable -->
+<!-- @for(user of users; track user; 
+let i = $index;
+let f = $first;
+let l = $last
+){ -->
+<!-- <h4>{{$first}}</h4> -->
+<!-- @if(f || l){
+      <h1 style="background-color: red;">this is our {{i+1}} user & name is {{user}}</h1>
+    }
+    @else{
+      <h1>this is our {{i+1}} user & name is {{user}}</h1>
+    } -->
+<!-- @if($odd){
+        <h1 style="background-color: blue;">this is our {{i}} user & name is {{user}}</h1>
+      }
+      @if($even){
+        <h1 style="background-color: skyblue;">this is our {{i}} user & name is {{user}}</h1>
+      } -->
+<!-- <h1>{{$count}}</h1> -->
+<!-- } -->
+
+<!-- @empty(){
+  <h1>No record found</h1>
+} -->
+
+
+<!-- Two way binding -->
+<!-- <input [(ngModel)] = "name" type="text" placeholder="Enter your name">
+<h1>{{name}}</h1> -->
+
+<!-- below is the other way but it's time consuming -->
+<!-- <input type="text" (input) = "updateName($event)" placeholder="Enter your name">
+<h1>{{name}}</h1> -->
+
+
+<!-- <h1>To-Do List</h1>
+<input type="text" [(ngModel)] = "task" placeholder="Enter New Task">
+<button (click) = "addTask()">Add Text</button>
+
+@for(task of taskList; track task.id){
+  <ul class="task-list">
+    <li>{{task.id}}</li>
+    <li>{{task.task}}</li>
+    <button (click) = "deleteTask(task.id)">Delete</button>
+  </ul>
+} -->
+
+
+<!-- Dynamic Styling -->
+<!-- <h1 
+[style.backgroundColor] = "bgColor"
+[style.fontSize.pt] = "fontSize"
+>Dynamic Styling</h1> -->
+<!-- [style.fontSize.px] = "fontSize" -->
+
+<!-- <h1 [style.fontSize] = "zoom ? headingSizeBig : headingSizeSmall">Heading</h1> -->
+<!-- <h1 [style.fontSize] = "zoom ? '50px' : '10px'">Heading</h1> -->
+<!-- <button (click) = "updateHeadingSize()">Toggle Font</button> -->
+
+
+
+<!-- Directives -->
+<!-- <h1 *ngIf = "show">Heading Tag</h1> -->
+
+<!-- <ul>
+  <li *ngFor = "let student of students">
+      {{student}}
+  </li>
+</ul> -->
+
+
+
+<!-- Interview Ques : how to do nested looping with the help of ngFor -->
+<!-- <ul>
+  <li *ngFor = "let student of studentsData">
+  {{student.name}}
+  <ul>
+    <li *ngFor = "let subjects of student.subjects">
+      {{subjects}}
+    </li>
+  </ul>
+  </li>
+</ul> -->
+
+
+
+<!-- *ngIf Directive -->
+<!-- <div *ngIf = "login; else elseBlock">
+   <a href="/">Logout</a>
+ </div>
+
+<ng-template #elseBlock>
+<a href="/">Login</a>
+</ng-template> -->
+
+<!-- <div *ngIf = "block == 0">
+  <h1>Show block</h1>
+</div>
+<div *ngIf = "block == 1">
+  <h1>Show block 1</h1>
+</div>
+<div *ngIf = "block == 2">
+  <h1>Show block 2</h1>
+</div>
+
+<button (click) = "updateBlock()">Update Block</button> -->
+
+
+<!-- *ngSwitch Directive -->
+
+<!-- <button (click) = "changeColor('orange')">Orange</button>
+<button (click) = "changeColor('white')">White</button>
+<button (click) = "changeColor('green')">Green</button>
+<div [ngSwitch] = "color">
+<h1 *ngSwitchCase = "'orange'"  style="background-color: orange;">Orange Color</h1>
+<h1 *ngSwitchCase = "'white'" style="background-color: white;">White Color</h1>
+<h1 *ngSwitchCase = "'green'" style="background-color: green;">Green Color</h1>
+<h1 *ngSwitchDefault>No Color</h1>
+</div> -->
+
+
+<!-- Routing & Header with Routing -->
+<!-- <router-outlet></router-outlet> or <router-outlet/> -->
+
+<!-- <app-header></app-header> -->
+<!-- <router-outlet/> -->
+
+
+<!-- Basic of Reactive Form -->
+<!-- <form action="" method="post"> -->
+<!-- <input type="text" placeholder="Enter name" [formControl] = "name"> -->
+<!-- <br> <br> -->
+<!-- <input type="password" placeholder="Enter password" [formControl] = "password"> -->
+<!-- <br> <br> -->
+<!-- <button type="button" (click) = "displayValue()">Login</button>  -->
+<!-- for data to display on console from .ts made button's type as button or comment form tag -->
+<!-- 
+  <h3>{{name.value}}</h3>
+  <h3>{{password.value}}</h3> -->
+
+<!-- <button type="button" (click) = "setValues()">Set Value in Fields</button>  -->
+<!-- </form> -->
+
+
+<!-- 
+<h1>Form Grouping in Reactive Forms</h1> 
+
+<form [formGroup] = "profileForm" (ngSubmit) = "onSubmit()"> 
+  <input type="text" placeholder="Enter name" formControlName = "name">  <br><br>
+  <input type="text" placeholder="Enter password" formControlName = "password">
+    <br><br>
+  <input type="text" placeholder="Enter email" formControlName = "email">
+  <br><br> -->
+<!-- <button>Submit</button> without writing it's type it's considered as element of form -->
+<!-- <button>Submit</button>
+   <button type="button" (click) = "setValue()">Set Value</button>
+</form>
+
+<h1>{{this.profileForm.value.email}}</h1> -->
+
+
+<!-- <h1>Reactive Forms Validation</h1>
+<form [formGroup] = "profileForm" (ngSubmit) = "onSubmit()"> 
+  <input type="text" placeholder="Enter name" formControlName = "name"> 
+
+  <span *ngIf = "name?.hasError('required')">Name is Required</span>
+  <span class = "error" *ngIf = "name?.invalid && (name?.dirty || name?.touched)">Provide your Name</span>
+
+  <br><br>
+
+  <input type="text" placeholder="Enter password" formControlName = "password">
+  <span *ngIf = "password?.hasError('required')">Password is Required</span>
+  <span class = "error" *ngIf = "password?.invalid && (password?.dirty || password?.touched)">Provide valid password</span>
+
+  <br><br>
+
+  <input type="text" placeholder="Enter email" formControlName = "email">
+  <span *ngIf = "email?.hasError('required')">Email is Required</span>
+  <span class = "error" *ngIf = "email?.invalid && (email?.dirty || email?.touched)">Provide valid email</span>
+
+  <br><br> -->
+<!-- <button>Submit</button> without writing it's type it's considered as element of form -->
+<!-- <button>Submit</button>
+</form> -->
+
+
+<!-- <h1>Template Driven Forms & Validations</h1>
+<form #userForm = "ngForm" (ngSubmit) = "addDetails(userForm.value)">
+
+  <input #name = "ngModel" type="text" required placeholder="Enter name" name="name" ngModel> -->
+<!-- with the help of name we get the value of field -->
+<!-- <span class="error" *ngIf="name.invalid && name.touched">Name is Required</span>
+  <br><br>
+
+  <input #password = "ngModel" type="text" minlength="5" maxlength="10" placeholder="Enter password" name="password" ngModel>
+  <span class="error" *ngIf="password.invalid && password.touched">Enter valid Password</span>
+  <br><br>
+  
+  <input #email = "ngModel" type="email" email placeholder="Enter email" name="email" ngModel>
+  <span class="error" *ngIf="email.invalid && email.touched">Enter valid Email</span>
+  <br><br>
+
+  <input #address = "ngModel" type="text" pattern="[a-zA-Z0-9\s]+" placeholder="Enter address" name="address" ngModel>
+  <span class="error" *ngIf="address.invalid && address.touched">Enter valid Address</span>
+  <br><br>
+
+  <select #gender = "ngModel" required name="gender" ngModel>
+
+    <option value="">Select Gender</option>
+    <option value="male">Male</option>
+    <option value="female">Female</option>
+
+  </select>
+  <span class="error" *ngIf="gender.invalid && gender.touched">Please Select a Gender</span>
+  <br><br>
+  <input type="range" min="0" max="20" name="range" ngModel>
+  <br><br>
+  <button [disabled] = "userForm.invalid">Add User</button>
+</form>
+
+<h3>{{userDetails?.name}}</h3>
+<h3>{{userDetails?.password}}</h3>
+<h3>{{userDetails?.gender}}</h3>
+<h3>{{userDetails?.range}}</h3>
+
+ -->
+
+
+<!-- Pass Data Parent to Child Component -->
+<!-- <app-user [user] = "userName" city = "Gurgaon"></app-user>
+
+<select #selectedUser (change) = "onUserChange(selectedUser.value)">
+  <option value="Harsh">Harsh</option>
+  <option value="Mohit">Mohit</option>
+  <option value="Shaam">Shaam</option>
+</select> -->
+
+<!-- Reuse Component -->
+<!-- @for(user of users; track user){
+  <div>
+    <app-user [user] = "user"></app-user>
+  </div>
+} -->
+
+
+<!-- Pass data Child to Parent Component -->
+<!-- <app-user (getUsers) = "handleUsers($event)"></app-user>
+@for(user of users; track user){
+  <div>
+    {{user}}
+  </div>
+} -->
+
+
+<!-- Pipes -->
+<!-- <h3>{{myname | uppercase}}</h3>
+<h3>{{myname | titlecase}}</h3>
+<h3>{{myname | lowercase}}</h3>
+
+<h3>{{date | date}}</h3>
+<h3>{{date | date: 'fullDate'}}</h3>
+<h3>{{date | date: 'hh:mm:ss'}}</h3>
+
+<h1>{{amount | currency}}</h1>
+<h1>{{amount | currency:'EUR'}}</h1>
+<h1>{{amount | currency:'INR'}}</h1>
+
+<h3>{{date | date: 'fullDate' | uppercase}}</h3> -->
+
+
+<!-- Custom Pipe -->
+<!-- <h1>{{amount | currencyConverter}}</h1>
+<h1>{{100 | currencyConverter : 10}}</h1>
+<h1>{{50 | currencyConverter : 5}}</h1> -->
+
+<!-- <h1>Component Life Cycle Methods</h1>
+<button (click) = "updateCounter()">Count : {{counter}}</button>
+
+<div *ngIf = "counter != 5">
+  <app-admin [counter] = "counter" #admin></app-admin>
+</div> -->
+
+
+<!-- Services -->
+
+<!-- <button (click) = "productData()" >Load Products</button> -->
+<!-- @for(item of productDescription; track item){
+  <h1>{{item.name}}, {{item.brand}}, {{item.price}}</h1>
+} -->
+
+<!-- Call API with Services -->
+
+<!-- @for(product of productList; track product.id){
+  <ul>
+    <li> <b>Name: </b> {{product.title}} </li>
+    <li> <b>Price: </b> {{product.price}} </li>
+    <li> <b>Rating: </b> {{product.rating}} </li>
+    <li> <b>Category: </b> {{product.category}} </li>
+    <li><img src="{{product.thumbnail}}" alt=""></li>
+  </ul>
+} -->
+
+<!-- JSON Server with API -->
+<!-- @for(user of users; track user){
+  <ul>
+    <li>{{user.name}}</li>
+    <li>{{user.age}}</li>
+    <li>{{user.email}}</li>
+  </ul>
+ } -->
+
+
+<!-- <ul *ngFor = "let user of users">
+    <li>{{user.name}}</li>
+    <li>{{user.age}}</li>
+    <li>{{user.email}}</li>
+  </ul> -->
+
+
+
+<!-- POST API  -->
+<!-- <form #userForm="ngForm" (ngSubmit)="addUser(userForm.value)">
+  <input type="text" placeholder="Enter Name" name="name" [ngModel] = "selectedUser?.name">
+  <br><br>
+  <input type="text" placeholder="Enter Email" name="email" [ngModel] = "selectedUser?.email">
+  <br><br>
+  <input type="text" placeholder="Enter Age" name="age" [ngModel] = "selectedUser?.age">
+  <br><br> -->
+  <!-- @if(!selectedUser){ -->
+    <!-- if selectedUser not exists  -->
+    <!-- <button>Add User</button>
+  }
+  @else{
+    <button>Update User</button>
+  }
+
+</form>
+
+<ul *ngFor="let user of users">
+  <li>{{user.name}}</li>
+  <li>{{user.age}}</li>
+  <li>{{user.email}}</li>
+  <li><button (click) = "deleteUser(user.id)">Delete</button></li>
+  <li><button (click) = "selectUser(user.id)">Update User</button></li>
+</ul> -->
+
+
+<h1>Route Lazy Loading</h1>
+<a routerLink = "/admin">Go to Admin Page</a>
+
+
+<router-outlet></router-outlet>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 
 <style>
   :host {
     --bright-blue: oklch(51.01% 0.274 263.83);
@@ -323,14 +1017,6 @@
     </div>
   </div>
 </main>
+ -->
 
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-<!-- * * * * * * * * * * * The content above * * * * * * * * * * * * -->
-<!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * * -->
-<!-- * * * * * * * * * * and can be replaced.  * * * * * * * * * * * -->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-<!-- * * * * * * * * * * End of Placeholder  * * * * * * * * * * * * -->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-
-
-<router-outlet />
+<!-- <router-outlet /> -->
